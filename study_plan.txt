@@ -1,0 +1,5 @@
+Day 1: Basics
+Day 2: OOP
+Day 3: Collections
+Day 4: Exception Handling
+Day 5: Practice
